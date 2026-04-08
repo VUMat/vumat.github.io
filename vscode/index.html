@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Slava Matsukevich — Platform Engineer Portfolio — VS Code Theme">
+  <meta name="theme-color" content="#1e1e1e">
+  <title>Slava Matsukevich | Platform Engineer — VS Code</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ======================================================
+     TITLE BAR
+     ====================================================== -->
+<div class="titlebar">
+  <span class="titlebar-text">Slava Matsukevich — Portfolio — Visual Studio Code</span>
+  <div class="titlebar-controls">
+    <span class="titlebar-btn minimize"></span>
+    <span class="titlebar-btn maximize"></span>
+    <span class="titlebar-btn close"></span>
+  </div>
+</div>
+
+<!-- ======================================================
+     MAIN LAYOUT
+     ====================================================== -->
+<div class="main-layout">
+
+  <!-- Activity Bar -->
+  <div class="activitybar">
+    <div class="activitybar-icon active" title="Explorer">&#128462;</div>
+    <div class="activitybar-icon" title="Search">&#128269;</div>
+    <div class="activitybar-icon" title="Extensions">&#9881;</div>
+  </div>
+
+  <!-- Sidebar / File Explorer -->
+  <div class="sidebar">
+    <div class="sidebar-header">Explorer</div>
+    <div class="file-tree">
+      <div class="tree-folder open">PORTFOLIO</div>
+      <div class="tree-folder-children">
+        <div class="tree-file active" data-file="readme">
+          <span class="file-icon md">M</span> README.md
+        </div>
+        <div class="tree-file" data-file="skills">
+          <span class="file-icon json">{ }</span> skills.json
+        </div>
+        <div class="tree-file" data-file="experience">
+          <span class="file-icon log">L</span> experience.log
+        </div>
+        <div class="tree-file" data-file="certs">
+          <span class="file-icon json">{ }</span> certs.json
+        </div>
+        <div class="tree-file" data-file="community">
+          <span class="file-icon md">M</span> community.md
+        </div>
+        <div class="tree-file" data-file="education">
+          <span class="file-icon md">M</span> education.md
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editor Area -->
+  <div class="editor-area">
+
+    <!-- Tab Bar -->
+    <div class="tab-bar"></div>
+
+    <!-- Editor Content -->
+    <div class="editor-content">
+
+      <!-- ================================================
+           README.md — Hero / Summary
+           ================================================ -->
+      <div id="panel-readme" class="editor-panel" data-label="README.md" data-icon="M">
+        <div class="readme-hero">
+          <div class="line"><span class="cmt"># Slava Matsukevich</span></div>
+          <div class="line"></div>
+          <div class="line"><span class="readme-subtitle">Platform Engineer &middot; Cloud Architect &middot; Security Automation</span></div>
+          <div class="line"></div>
+          <div class="line"><span class="cmt">## About</span></div>
+          <div class="line"></div>
+          <div class="line">10+ years building cloud infrastructure for startups, Fortune 500, and US</div>
+          <div class="line">government security teams. Currently <span class="type">Platform Engineer @ TikTok USDS</span>,</div>
+          <div class="line">securing offensive security operations across four major cloud providers.</div>
+          <div class="line"></div>
+          <div class="line"><span class="cmt">## Contact</span></div>
+          <div class="line"></div>
+          <div class="line"><span class="punct">-</span> <span class="var">Location:</span> SF Bay Area, CA</div>
+          <div class="line"><span class="punct">-</span> <span class="var">Email:</span> <a href="mailto:viachaslau.matsukevich@gmail.com">viachaslau.matsukevich@gmail.com</a></div>
+          <div class="line"><span class="punct">-</span> <span class="var">LinkedIn:</span> <a href="https://linkedin.com/in/viachaslau-matsukevich" target="_blank" rel="noopener noreferrer">linkedin.com/in/viachaslau-matsukevich</a></div>
+          <div class="line"></div>
+          <div class="line"><span class="cmt">## Quick Links</span></div>
+          <div class="line"></div>
+          <div class="readme-links">
+            <a href="mailto:viachaslau.matsukevich@gmail.com" class="readme-link">&#9993; Email</a>
+            <a href="https://linkedin.com/in/viachaslau-matsukevich" class="readme-link" target="_blank" rel="noopener noreferrer">in LinkedIn</a>
+            <a href="/" class="readme-link">&#9658; Terminal Version</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================================================
+           skills.json
+           ================================================ -->
+      <div id="panel-skills" class="editor-panel" data-label="skills.json" data-icon="{ }">
+        <div class="line"><span class="punct">{</span></div>
+        <div class="line"></div>
+
+        <div class="line indent-1"><span class="cmt">// Cloud Platforms</span></div>
+        <div class="line indent-1"><span class="str">"cloud"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"AWS"</span>, <span class="str">"GCP"</span>, <span class="str">"Azure"</span>, <span class="str">"OCI"</span>, <span class="str">"Alibaba Cloud"</span><span class="punct">],</span></div>
+        <div class="line"></div>
+
+        <div class="line indent-1"><span class="cmt">// Orchestration</span></div>
+        <div class="line indent-1"><span class="str">"orchestration"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"Kubernetes"</span>, <span class="str">"GKE"</span>, <span class="str">"AKS"</span>, <span class="str">"EKS"</span>, <span class="str">"Helm"</span>, <span class="str">"Docker"</span>, <span class="str">"ArgoCD"</span><span class="punct">],</span></div>
+        <div class="line"></div>
+
+        <div class="line indent-1"><span class="cmt">// IaC &amp; Automation</span></div>
+        <div class="line indent-1"><span class="str">"iac"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"Terraform"</span>, <span class="str">"Ansible"</span>, <span class="str">"Puppet"</span>, <span class="str">"CloudFormation"</span><span class="punct">],</span></div>
+        <div class="line"></div>
+
+        <div class="line indent-1"><span class="cmt">// CI/CD</span></div>
+        <div class="line indent-1"><span class="str">"cicd"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"GitHub Actions"</span>, <span class="str">"Argo Rollouts"</span>, <span class="str">"Concourse CI"</span>, <span class="str">"Jenkins"</span>, <span class="str">"Azure DevOps"</span><span class="punct">],</span></div>
+        <div class="line"></div>
+
+        <div class="line indent-1"><span class="cmt">// Languages</span></div>
+        <div class="line indent-1"><span class="str">"languages"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"Python"</span>, <span class="str">"Bash"</span><span class="punct">],</span></div>
+        <div class="line"></div>
+
+        <div class="line indent-1"><span class="cmt">// Observability</span></div>
+        <div class="line indent-1"><span class="str">"observability"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"Datadog"</span>, <span class="str">"Grafana"</span>, <span class="str">"Prometheus"</span>, <span class="str">"Splunk"</span><span class="punct">],</span></div>
+        <div class="line"></div>
+
+        <div class="line indent-1"><span class="cmt">// Security</span></div>
+        <div class="line indent-1"><span class="str">"security"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"Wiz"</span>, <span class="str">"Aqua"</span>, <span class="str">"Elastic SIEM"</span>, <span class="str">"Kibana"</span>, <span class="str">"SentinelOne"</span><span class="punct">],</span></div>
+        <div class="line"></div>
+
+        <div class="line indent-1"><span class="cmt">// AI / ML Infra</span></div>
+        <div class="line indent-1"><span class="str">"ai_ml"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"GCP Vertex AI"</span>, <span class="str">"Gemini API"</span>, <span class="str">"LLM Pipelines"</span>, <span class="str">"MCP Tooling"</span><span class="punct">]</span></div>
+        <div class="line"></div>
+
+        <div class="line"><span class="punct">}</span></div>
+      </div>
+
+      <!-- ================================================
+           experience.log
+           ================================================ -->
+      <div id="panel-experience" class="editor-panel" data-label="experience.log" data-icon="L">
+
+        <!-- TikTok USDS -->
+        <div class="editor-job">
+          <div class="line"><span class="editor-job-title"><span class="fn">Platform Engineer</span> <span class="punct">@</span> <span class="type">TikTok (USDS)</span> <span class="hl">CURRENT</span></span></div>
+          <div class="line"><span class="editor-job-meta">San Francisco, CA &middot; Nov 2024 &ndash; Present</span></div>
+          <div class="line"><span class="cmt">// Offensive Security Operations &mdash; securing OSO infrastructure across AWS, Azure, GCP, and OCI.</span></div>
+          <ul>
+            <li>Architected LLM deployment pipeline on internal GPU cluster; <span class="num">saved $240k+ annually</span>, eliminating a 6-month H100 procurement lead time for AI safety and bias testing.</li>
+            <li>Built proprietary Attack Surface Management (ASM) tool from 0&#8594;1 in Python to continuously analyze the division's external attack surface; <span class="num">saved $200k+ annually</span>, replacing commercial alternatives.</li>
+            <li>Designed and implemented CI/CD pipelines for exploit development and deployment workflows; owned GitHub Enterprise adoption for the division, authored DevSecOps guidelines and repository security standards.</li>
+          </ul>
+          <div class="editor-tags">
+            <span class="editor-tag">AWS</span><span class="editor-tag">Azure</span><span class="editor-tag">GCP</span>
+            <span class="editor-tag">OCI</span><span class="editor-tag">Kubernetes</span><span class="editor-tag">Ansible</span>
+            <span class="editor-tag">Terraform</span><span class="editor-tag">ArgoCD</span><span class="editor-tag">GitHub Actions</span>
+            <span class="editor-tag">Python</span><span class="editor-tag">Bash</span><span class="editor-tag">Gemini API</span>
+            <span class="editor-tag">Devin</span><span class="editor-tag">GitHub Copilot</span>
+          </div>
+        </div>
+
+        <!-- Highnote -->
+        <div class="editor-job">
+          <div class="line"><span class="editor-job-title"><span class="fn">Senior Infrastructure Engineer</span> <span class="punct">@</span> <span class="type">Highnote</span></span></div>
+          <div class="line"><span class="editor-job-meta">San Francisco, CA &middot; Jun 2023 &ndash; Nov 2024</span></div>
+          <div class="line"><span class="cmt">// FinTech startup &mdash; modern card and payment platform.</span></div>
+          <ul>
+            <li>Rebuilt container security posture: PSP &#8594; Pod Security Standards migration; <span class="num">+20% compliance</span>, unblocked K8s upgrade path.</li>
+            <li>Launched Argo Rollouts for canary deployments across all production services, enabling swift rollback.</li>
+            <li>Achieved CIS benchmark compliance for GCP and AWS; pivotal in securing a major bank partnership.</li>
+            <li>Implemented Wiz for cloud security posture management across all environments.</li>
+          </ul>
+          <div class="editor-tags">
+            <span class="editor-tag">GCP</span><span class="editor-tag">AWS</span><span class="editor-tag">GKE</span>
+            <span class="editor-tag">Terraform</span><span class="editor-tag">Argo Rollouts</span>
+            <span class="editor-tag">GitHub Actions</span><span class="editor-tag">Wiz</span>
+          </div>
+        </div>
+
+        <!-- Altoros 2022 -->
+        <div class="editor-job">
+          <div class="line"><span class="editor-job-title"><span class="fn">Cloud Solutions Architect</span> <span class="punct">@</span> <span class="type">Altoros</span></span></div>
+          <div class="line"><span class="editor-job-meta">US (Remote) &middot; Apr 2022 &ndash; May 2023</span></div>
+          <ul>
+            <li>Built Azure AKS security analysis POCs; GitHub Actions automation cut testing time <span class="num">50%</span> and manual effort <span class="num">40%</span>.</li>
+            <li>Trained 5 platform engineers at Canada's largest bank on VMware Tanzu; enhanced Concourse CI pipelines reducing deployment failures.</li>
+            <li>Designed and delivered Kubernetes security workshops for enterprise engineering teams.</li>
+          </ul>
+          <div class="editor-tags">
+            <span class="editor-tag">Kubernetes</span><span class="editor-tag">Azure</span><span class="editor-tag">AKS</span>
+            <span class="editor-tag">GitHub Actions</span><span class="editor-tag">VMware Tanzu</span><span class="editor-tag">Concourse CI</span>
+          </div>
+        </div>
+
+        <!-- CTDev -->
+        <div class="editor-job">
+          <div class="line"><span class="editor-job-title"><span class="fn">Solutions Architect</span> <span class="punct">@</span> <span class="type">CTDev</span></span></div>
+          <div class="line"><span class="editor-job-meta">Minsk, Belarus &middot; Jul 2020 &ndash; Mar 2022</span></div>
+          <ul>
+            <li>Designed cloud-native reporting solution on Azure + Alibaba Cloud for the world's largest reinsurance company.</li>
+            <li>Led Kubernetes migration for core business services, reducing infrastructure costs and improving deployment velocity.</li>
+          </ul>
+          <div class="editor-tags">
+            <span class="editor-tag">Azure</span><span class="editor-tag">Alibaba Cloud</span>
+            <span class="editor-tag">Kubernetes</span><span class="editor-tag">Helm</span><span class="editor-tag">Terraform</span>
+          </div>
+        </div>
+
+        <!-- Altoros 2018 -->
+        <div class="editor-job">
+          <div class="line"><span class="editor-job-title"><span class="fn">Cloud Solutions Architect</span> <span class="punct">@</span> <span class="type">Altoros</span></span></div>
+          <div class="line"><span class="editor-job-meta">US / Australia / Belarus &middot; Oct 2018 &ndash; Jul 2020</span></div>
+          <ul>
+            <li>Led global cloud transformations for Fortune 500 clients &mdash; Toyota, Vanguard, eBay/StubHub, AAA; <span class="num">reduced cloud costs up to 50%</span>.</li>
+            <li>Tech Lead for PCF delivery at Vanguard (AWS + vSphere); GitOps pipelines cut upgrade time <span class="num">50%</span>.</li>
+            <li>Delivered cloud architecture workshops and trainings across the US and Australia.</li>
+          </ul>
+          <div class="editor-tags">
+            <span class="editor-tag">AWS</span><span class="editor-tag">Azure</span><span class="editor-tag">Terraform</span>
+            <span class="editor-tag">Concourse CI</span><span class="editor-tag">VMware Tanzu</span><span class="editor-tag">PCF</span>
+            <span class="editor-tag">Cloud Foundry</span>
+          </div>
+        </div>
+
+        <!-- EPAM -->
+        <div class="editor-job">
+          <div class="line"><span class="editor-job-title"><span class="fn">Systems Engineer / DevOps</span> <span class="punct">@</span> <span class="type">EPAM Systems</span></span></div>
+          <div class="line"><span class="editor-job-meta">Minsk, Belarus &middot; Sep 2017 &ndash; Oct 2018</span></div>
+          <ul>
+            <li>Administered CI/CD infrastructure serving 30,000 users; defined SLOs/SLIs and maintained on-call rotation.</li>
+            <li>Automated provisioning workflows with Puppet, reducing configuration drift and manual toil.</li>
+          </ul>
+          <div class="editor-tags">
+            <span class="editor-tag">Jenkins</span><span class="editor-tag">Puppet</span>
+            <span class="editor-tag">GitLab</span><span class="editor-tag">Red Hat Linux</span>
+          </div>
+        </div>
+
+        <!-- Information Center -->
+        <div class="editor-job">
+          <div class="line"><span class="editor-job-title"><span class="fn">Lead System Administrator</span> <span class="punct">@</span> <span class="type">Information Center</span></span></div>
+          <div class="line"><span class="editor-job-meta">Minsk, Belarus &middot; Oct 2014 &ndash; Aug 2017</span></div>
+          <ul>
+            <li>Built and managed PKI infrastructure based on virtualization and Linux.</li>
+          </ul>
+          <div class="editor-tags">
+            <span class="editor-tag">Linux</span><span class="editor-tag">PKI</span>
+            <span class="editor-tag">Virtualization</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ================================================
+           certs.json
+           ================================================ -->
+      <div id="panel-certs" class="editor-panel" data-label="certs.json" data-icon="{ }">
+        <div class="line"><span class="cmt">// Certifications</span></div>
+        <div class="line"></div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+          <div class="editor-cert">
+            <span class="editor-cert-issuer">Microsoft</span>
+            <span class="editor-cert-name">Azure Solutions Architect Expert</span>
+          </div>
+          <div class="editor-cert">
+            <span class="editor-cert-issuer">Google</span>
+            <span class="editor-cert-name">Professional Cloud Architect</span>
+          </div>
+          <div class="editor-cert">
+            <span class="editor-cert-issuer">CNCF</span>
+            <span class="editor-cert-name">Certified Kubernetes Administrator (CKA)</span>
+          </div>
+          <div class="editor-cert">
+            <span class="editor-cert-issuer">Microsoft</span>
+            <span class="editor-cert-name">GitHub Copilot</span>
+          </div>
+        </div>
+
+        <hr class="editor-sep">
+
+        <div class="line"><span class="cmt">// Recognition</span></div>
+        <div class="line"></div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[#]</span>
+          <div>
+            <span class="editor-award-title">Alibaba Cloud MVP</span>
+            <span class="editor-award-source"> &middot; DevOps Institute Ambassador (Oct 2023&ndash;Present) &middot; CD Foundation Ambassador (Apr 2024&ndash;Apr 2025)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================================================
+           community.md
+           ================================================ -->
+      <div id="panel-community" class="editor-panel" data-label="community.md" data-icon="M">
+
+        <div class="line"><span class="cmt"># Community</span></div>
+        <div class="line"></div>
+
+        <!-- Volunteering -->
+        <div class="line"><span class="cmt">## Volunteering &amp; Judging</span></div>
+        <div class="line"></div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[J]</span>
+          <div>
+            <span class="editor-award-title">CODiE Awards Judge</span>
+            <span class="editor-award-source"> &mdash; SIIA, 2023 &amp; 2025</span>
+          </div>
+        </div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[J]</span>
+          <div>
+            <span class="editor-award-title">Globee Awards &mdash; Industry Expert &amp; Judge</span>
+            <span class="editor-award-source"> &mdash; 2022</span>
+            <div class="editor-award-quote">IT World Awards, Golden Bridge Awards, Disruptor Company Awards, American Best in Business Awards</div>
+          </div>
+        </div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[J]</span>
+          <div>
+            <span class="editor-award-title">Hackathon Judge</span>
+            <span class="editor-award-source"> &mdash; HackNYU (Feb 2022), HackGSU (Mar 2022), Mega Hackathon (Apr 2022)</span>
+          </div>
+        </div>
+
+        <div class="line"></div>
+        <hr class="editor-sep">
+
+        <!-- Technical Reviewer -->
+        <div class="line"><span class="cmt">## Technical Reviewer</span></div>
+        <div class="line"></div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[B]</span>
+          <div>
+            <span class="editor-award-title">Developing Cloud-Native Solutions with Microsoft Azure and .NET</span>
+            <span class="editor-award-source"> &mdash; Apress, 2022</span>
+          </div>
+        </div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[B]</span>
+          <div>
+            <span class="editor-award-title">Architecting a Modern Data Warehouse for Large Enterprises</span>
+            <span class="editor-award-source"> &mdash; Apress, 2023</span>
+          </div>
+        </div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[B]</span>
+          <div>
+            <span class="editor-award-title">Embracing DevOps Release Management</span>
+            <span class="editor-award-source"> &mdash; Packt, 2024</span>
+          </div>
+        </div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[B]</span>
+          <div>
+            <span class="editor-award-title">Kubernetes Anti Patterns</span>
+            <span class="editor-award-source"> &mdash; Packt, 2024</span>
+          </div>
+        </div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[B]</span>
+          <div>
+            <span class="editor-award-title">Microsoft Copilot in Azure: AI-powered Cloud Automation and Optimization</span>
+            <span class="editor-award-source"> &mdash; Packt, 2025</span>
+          </div>
+        </div>
+
+        <div class="line"></div>
+        <hr class="editor-sep">
+
+        <!-- HackerNoon -->
+        <div class="line"><span class="cmt">## HackerNoon Contributor of the Year &mdash; Noonies 2022</span></div>
+        <div class="line"></div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[&#9733;]</span>
+          <div>
+            <span class="editor-award-title">Master of the Edge of Computing</span>
+            <span class="editor-award-source"> &middot; Azure &middot; China &middot; CI/CD &middot; Serverless</span>
+          </div>
+        </div>
+
+        <div class="line"></div>
+        <hr class="editor-sep">
+
+        <!-- Courses -->
+        <div class="line"><span class="cmt">## Courses</span></div>
+        <div class="line"></div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[C]</span>
+          <div>
+            <span class="editor-award-title"><a href="https://www.udemy.com/course/devops-get-started/" target="_blank" rel="noopener noreferrer">DevOps Get Started</a></span>
+            <span class="editor-award-source"> &mdash; Udemy, Mar 2022&ndash;Present</span>
+            <div class="editor-award-quote">Docker, Azure, Linux, Azure DevOps, Kubernetes, AKS</div>
+          </div>
+        </div>
+
+        <div class="editor-award">
+          <span class="editor-award-icon">[C]</span>
+          <div>
+            <span class="editor-award-title">CI/CD and DevOps: The Ultimate Jenkins Masterclass</span>
+            <span class="editor-award-source"> &mdash; KnowledgeHut, Nov 2022&ndash;Feb 2023</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ================================================
+           education.md
+           ================================================ -->
+      <div id="panel-education" class="editor-panel" data-label="education.md" data-icon="M">
+        <div class="line"><span class="cmt"># Education</span></div>
+        <div class="line"></div>
+        <div class="line"><span class="fn">Master's Degree in Computer Science</span></div>
+        <div class="line"><span class="type">Belarusian National Technical University</span></div>
+        <div class="line"><span class="editor-job-meta">2010 &ndash; 2015 &middot; Minsk, Belarus</span></div>
+      </div>
+
+    </div><!-- .editor-content -->
+  </div><!-- .editor-area -->
+
+</div><!-- .main-layout -->
+
+<!-- ======================================================
+     STATUS BAR
+     ====================================================== -->
+<div class="statusbar">
+  <div class="statusbar-left">
+    <span>&#9432; main</span>
+    <span>UTF-8</span>
+    <span>LF</span>
+  </div>
+  <div class="statusbar-right">
+    <span>Markdown</span>
+    <a href="/">&#9658; Terminal Version</a>
+  </div>
+</div>
+
+<!-- Mobile sidebar toggle -->
+<button class="mobile-toggle" aria-label="Toggle sidebar">&#9776;</button>
+
+<script src="main.js"></script>
+</body>
+</html>
